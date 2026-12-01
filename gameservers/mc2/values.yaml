@@ -1,6 +1,6 @@
 image:
   repository: itzg/minecraft-bedrock-server
-  tag: 2026.11.1
+  tag: 2026.12.0
 
 udpPortRange:
   start: 19140
