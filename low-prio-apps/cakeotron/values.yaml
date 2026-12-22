@@ -7,4 +7,4 @@ dateserviceImage:
   tag: 416
 uiImage:
   repository: rasmus256docker/cakeotron-ui
-  tag: 415
+  tag: 416
